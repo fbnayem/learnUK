@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "source": {
    "courses": "Discover Uni (Office for Students, HESA and the UK higher education funding bodies), Open Government Licence v3.0",
    "facts": "Wikidata (CC0), matched by UK Provider Reference Number",
@@ -226,7 +226,7 @@
    "website": "https://bristol.ac.uk",
    "founded": 1909,
    "wikidata": "Q459506",
-   "courseCount": 220
+   "courseCount": 222
   },
   {
    "slug": "brunel-university-of-london",
@@ -325,7 +325,7 @@
    "website": "https://www.chi.ac.uk/",
    "founded": 1839,
    "wikidata": "Q3551577",
-   "courseCount": 44
+   "courseCount": 71
   },
   {
    "slug": "city-university-of-london",
@@ -413,7 +413,7 @@
    "website": "https://durham.ac.uk",
    "founded": 1832,
    "wikidata": "Q458393",
-   "courseCount": 139
+   "courseCount": 141
   },
   {
    "slug": "university-of-east-anglia",
@@ -424,7 +424,7 @@
    "website": "https://www.uea.ac.uk/",
    "founded": 1963,
    "wikidata": "Q1045828",
-   "courseCount": 352
+   "courseCount": 328
   },
   {
    "slug": "university-of-east-london-higher-education-corporation",
@@ -457,7 +457,7 @@
    "website": "https://www.ed.ac.uk",
    "founded": 1583,
    "wikidata": "Q160302",
-   "courseCount": 351
+   "courseCount": 348
   },
   {
    "slug": "edinburgh-napier-university",
@@ -490,7 +490,7 @@
    "website": "http://info.ex.ac.uk/",
    "founded": 1955,
    "wikidata": "Q1414861",
-   "courseCount": 216
+   "courseCount": 221
   },
   {
    "slug": "falmouth-university",
@@ -633,7 +633,7 @@
    "website": "https://www.hw.ac.uk/",
    "founded": 1821,
    "wikidata": "Q1610024",
-   "courseCount": 93
+   "courseCount": 94
   },
   {
    "slug": "university-of-hertfordshire",
@@ -655,7 +655,7 @@
    "website": "http://hud.ac.uk/",
    "founded": 1992,
    "wikidata": "Q3056815",
-   "courseCount": 154
+   "courseCount": 152
   },
   {
    "slug": "university-of-hull",
@@ -732,7 +732,7 @@
    "website": "http://www.uclan.ac.uk/",
    "founded": 1828,
    "wikidata": "Q1857773",
-   "courseCount": 223
+   "courseCount": 234
   },
   {
    "slug": "university-of-lancaster",
@@ -809,7 +809,7 @@
    "website": "https://le.ac.uk",
    "founded": 1921,
    "wikidata": "Q1333399",
-   "courseCount": 207
+   "courseCount": 216
   },
   {
    "slug": "university-of-lincoln",
@@ -853,7 +853,7 @@
    "website": "http://www.hope.ac.uk/",
    "founded": 1844,
    "wikidata": "Q1818020",
-   "courseCount": 143
+   "courseCount": 155
   },
   {
    "slug": "liverpool-institute-for-performing-arts",
@@ -1282,7 +1282,7 @@
    "website": "http://www.salford.ac.uk/",
    "founded": 1896,
    "wikidata": "Q2738622",
-   "courseCount": 200
+   "courseCount": 197
   },
   {
    "slug": "screen-and-film-school",
@@ -1370,7 +1370,7 @@
    "website": "https://st-andrews.ac.uk",
    "founded": 1413,
    "wikidata": "Q216273",
-   "courseCount": 993
+   "courseCount": 1019
   },
   {
    "slug": "st-mary-s-university-college",
@@ -1568,7 +1568,7 @@
    "website": "https://www.ucl.ac.uk",
    "founded": 1826,
    "wikidata": "Q193196",
-   "courseCount": 426
+   "courseCount": 415
   },
   {
    "slug": "university-college-of-estate-management",
